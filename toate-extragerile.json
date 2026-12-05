@@ -1,0 +1,262 @@
+{
+  "loto649": {
+    "date": "2026-12-03",
+    "numbers": [
+      31,
+      3,
+      15,
+      45,
+      47,
+      7
+    ],
+    "categories": [
+      {
+        "category": "I (6/6)",
+        "winners": "REPORT",
+        "prize": "482.330,64",
+        "report": "1.346.463,04"
+      },
+      {
+        "category": "II (5/6)",
+        "winners": "2",
+        "prize": "80.388,44",
+        "report": "-"
+      },
+      {
+        "category": "III (4/6)",
+        "winners": "354",
+        "prize": "454,17",
+        "report": "-"
+      },
+      {
+        "category": "IV (3/6)",
+        "winners": "6.533",
+        "prize": "50.00",
+        "report": "-"
+      }
+    ],
+    "total_fund": "La tragerea Loto 6/49 din 29.11.2026, s-au încasat 4.151.760 lei din 518.970 variante puse pe 255.468 bilete."
+  },
+  "noroc": {
+    "date": "2026-12-03",
+    "numbers": [
+      3316558
+    ],
+    "categories": [
+      {
+        "category": "I",
+        "winners": "3316558",
+        "prize": "REPORT",
+        "report": "26.401,68"
+      },
+      {
+        "category": "II",
+        "winners": "316558",
+        "prize": "REPORT",
+        "report": "26.401,68"
+      },
+      {
+        "category": "III",
+        "winners": "16558",
+        "prize": "REPORT",
+        "report": "26.401,68"
+      },
+      {
+        "category": "IV",
+        "winners": "6558",
+        "prize": "4",
+        "report": "6.600,42"
+      },
+      {
+        "category": "V",
+        "winners": "558",
+        "prize": "104",
+        "report": "507,72"
+      },
+      {
+        "category": "N+3",
+        "winners": "3316561",
+        "prize": "REPORT",
+        "report": "8.800,56"
+      },
+      {
+        "category": "N-3",
+        "winners": "3316555",
+        "prize": "REPORT",
+        "report": "8.800,56"
+      }
+    ],
+    "total_fund": "La tragerea Noroc din 29.11.2026, s-au încasat 627.764 lei din 156.941 variante puse pe 110.994 bilete."
+  },
+  "loto540": {
+    "date": "2026-12-03",
+    "numbers": [
+      37,
+      20,
+      9,
+      27,
+      34,
+      33
+    ],
+    "categories": [
+      {
+        "category": "I (*5/6)",
+        "winners": "REPORT",
+        "prize": "143.701,00",
+        "report": "1.269.604,00"
+      },
+      {
+        "category": "II (5/6)",
+        "winners": "REPORT",
+        "prize": "71.850,50",
+        "report": "71.850,50"
+      },
+      {
+        "category": "III (4/6)",
+        "winners": "128",
+        "prize": "561,33",
+        "report": "-"
+      }
+    ],
+    "total_fund": "La tragerea Loto 5/40 din 29.11.2026, s-au încasat 673.690 lei, 134.738 variante puse pe 55.157 bilete."
+  },
+  "norocplus": {
+    "date": "2026-12-03",
+    "numbers": [
+      620522
+    ],
+    "categories": [
+      {
+        "category": "I",
+        "winners": "620522",
+        "prize": "REPORT",
+        "report": "14.359,92"
+      },
+      {
+        "category": "II",
+        "winners": "62052 - 20522",
+        "prize": "1",
+        "report": "14.359,92"
+      },
+      {
+        "category": "III",
+        "winners": "6205 - 0522",
+        "prize": "12",
+        "report": "897,49"
+      },
+      {
+        "category": "IV",
+        "winners": "620 - 522",
+        "prize": "102",
+        "report": "105,58"
+      },
+      {
+        "category": "V",
+        "winners": "62 - 22",
+        "prize": "997",
+        "report": "21,60"
+      }
+    ],
+    "total_fund": "La tragerea Noroc Plus din 29.11.2026, s-au încasat 353.118 lei din 117.706 variante puse pe 83.364 bilete."
+  },
+  "supernoroc": {
+    "date": "2026-12-03",
+    "numbers": [
+      38772
+    ],
+    "categories": [
+      {
+        "category": "I",
+        "winners": "038772",
+        "prize": "REPORT",
+        "report": "9.416,48"
+      },
+      {
+        "category": "II",
+        "winners": "03877 - 38772",
+        "prize": "2",
+        "report": "20.150,64"
+      },
+      {
+        "category": "III",
+        "winners": "0387 - 8772",
+        "prize": "6",
+        "report": "1.177,06"
+      },
+      {
+        "category": "IV",
+        "winners": "038 - 772",
+        "prize": "115",
+        "report": "61,41"
+      },
+      {
+        "category": "V",
+        "winners": "03 - 72",
+        "prize": "979",
+        "report": "14,42"
+      }
+    ],
+    "total_fund": "La tragerea Super Noroc din 29.11.2026, s-au încasat 110.546 lei din 55.273 variante puse pe 32.903 bilete."
+  },
+  "joker": {
+    "date": "2026-12-03",
+    "numbers": [
+      9,
+      12,
+      18,
+      22,
+      38
+    ],
+    "categories": [
+      {
+        "category": "I (5/5+J)",
+        "winners": "REPORT",
+        "prize": "145.074,18",
+        "report": "345.074,18"
+      },
+      {
+        "category": "II (5/5)",
+        "winners": "5",
+        "prize": "6.273,47",
+        "report": "-"
+      },
+      {
+        "category": "III (4/5+J)",
+        "winners": "4",
+        "prize": "7.841,84",
+        "report": "-"
+      },
+      {
+        "category": "IV (4/5)",
+        "winners": "50",
+        "prize": "313,67",
+        "report": "-"
+      },
+      {
+        "category": "V (3/5+J)",
+        "winners": "57",
+        "prize": "343,94",
+        "report": "-"
+      },
+      {
+        "category": "VI (3/5)",
+        "winners": "1.267",
+        "prize": "40,23",
+        "report": "-"
+      },
+      {
+        "category": "VII (2/5+J)",
+        "winners": "634",
+        "prize": "37,10",
+        "report": "-"
+      },
+      {
+        "category": "VIII (1/5+J)",
+        "winners": "2.666",
+        "prize": "94",
+        "report": "-"
+      }
+    ],
+    "total_fund": "La tragerea Joker din 29.11.2026, s-au incasat 2.168.257 lei din 309.751 variante puse pe 158.155 bilete."
+  }
+}

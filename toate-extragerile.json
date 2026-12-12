@@ -1,0 +1,262 @@
+{
+  "loto649": {
+    "date": "2026-12-10",
+    "numbers": [
+      32,
+      22,
+      41,
+      42,
+      30,
+      17
+    ],
+    "categories": [
+      {
+        "category": "I (6/6)",
+        "winners": "REPORT",
+        "prize": "680.771,28",
+        "report": "3.238.655,84"
+      },
+      {
+        "category": "II (5/6)",
+        "winners": "4",
+        "prize": "56.730,94",
+        "report": "-"
+      },
+      {
+        "category": "III (4/6)",
+        "winners": "286",
+        "prize": "793,43",
+        "report": "-"
+      },
+      {
+        "category": "IV (3/6)",
+        "winners": "6.057",
+        "prize": "50.00",
+        "report": "-"
+      }
+    ],
+    "total_fund": "La tragerea Loto 6/49 din 6.12.2026, s-au încasat 6.025.923 lei din 669.547 variante puse pe 327.317 bilete."
+  },
+  "noroc": {
+    "date": "2026-12-10",
+    "numbers": [
+      5777016
+    ],
+    "categories": [
+      {
+        "category": "I",
+        "winners": "5777016",
+        "prize": "REPORT",
+        "report": "33.274,08"
+      },
+      {
+        "category": "II",
+        "winners": "777016",
+        "prize": "REPORT",
+        "report": "33.274,08"
+      },
+      {
+        "category": "III",
+        "winners": "77016",
+        "prize": "1",
+        "report": "33.274,08"
+      },
+      {
+        "category": "IV",
+        "winners": "7016",
+        "prize": "14",
+        "report": "2.376,72"
+      },
+      {
+        "category": "V",
+        "winners": "016",
+        "prize": "134",
+        "report": "496,62"
+      },
+      {
+        "category": "N+3",
+        "winners": "5777019",
+        "prize": "REPORT",
+        "report": "11.091,36"
+      },
+      {
+        "category": "N-3",
+        "winners": "5777013",
+        "prize": "REPORT",
+        "report": "11.091,36"
+      }
+    ],
+    "total_fund": "La tragerea Noroc din 6.12.2026, s-au încasat 820.672 lei din 205.168 variante puse pe 143.255 bilete."
+  },
+  "loto540": {
+    "date": "2026-12-10",
+    "numbers": [
+      9,
+      17,
+      24,
+      8,
+      20,
+      3
+    ],
+    "categories": [
+      {
+        "category": "I (*5/6)",
+        "winners": "1",
+        "prize": "1.657.209,20",
+        "report": "-"
+      },
+      {
+        "category": "II (5/6)",
+        "winners": "REPORT",
+        "prize": "70.629,00",
+        "report": "70.629,00"
+      },
+      {
+        "category": "III (4/6)",
+        "winners": "109",
+        "prize": "647,97",
+        "report": "-"
+      }
+    ],
+    "total_fund": "La tragerea Loto 5/40 din 6.12.2026, s-au încasat 1.106.736 lei, 184.456 variante puse pe 74.394 bilete."
+  },
+  "norocplus": {
+    "date": "2026-12-10",
+    "numbers": [
+      318411
+    ],
+    "categories": [
+      {
+        "category": "I",
+        "winners": "318411",
+        "prize": "REPORT",
+        "report": "16.752,96"
+      },
+      {
+        "category": "II",
+        "winners": "31841 - 18411",
+        "prize": "1",
+        "report": "38.813,52"
+      },
+      {
+        "category": "III",
+        "winners": "3184 - 8411",
+        "prize": "8",
+        "report": "1.570,59"
+      },
+      {
+        "category": "IV",
+        "winners": "318 - 411",
+        "prize": "151",
+        "report": "83,21"
+      },
+      {
+        "category": "V",
+        "winners": "31 - 11",
+        "prize": "1.298",
+        "report": "19,36"
+      }
+    ],
+    "total_fund": "La tragerea Noroc Plus din 6.12.2026, s-au încasat 275.757 lei din 91.919 variante puse pe 67.468 bilete."
+  },
+  "supernoroc": {
+    "date": "2026-12-10",
+    "numbers": [
+      98421
+    ],
+    "categories": [
+      {
+        "category": "I",
+        "winners": "098421",
+        "prize": "REPORT",
+        "report": "8.578,88"
+      },
+      {
+        "category": "II",
+        "winners": "09842 - 98421",
+        "prize": "1",
+        "report": "8.578,88"
+      },
+      {
+        "category": "III",
+        "winners": "0984 - 8421",
+        "prize": "15",
+        "report": "428,94"
+      },
+      {
+        "category": "IV",
+        "winners": "098 - 421",
+        "prize": "82",
+        "report": "78,46"
+      },
+      {
+        "category": "V",
+        "winners": "09 - 21",
+        "prize": "929",
+        "report": "13,85"
+      }
+    ],
+    "total_fund": "La tragerea Super Noroc din 6.12.2026, s-au încasat 141.436 lei din 70.718 variante puse pe 42.643 bilete."
+  },
+  "joker": {
+    "date": "2026-12-10",
+    "numbers": [
+      5,
+      26,
+      1,
+      36,
+      16
+    ],
+    "categories": [
+      {
+        "category": "I (5/5+J)",
+        "winners": "REPORT",
+        "prize": "167.961,50",
+        "report": "815.117,56"
+      },
+      {
+        "category": "II (5/5)",
+        "winners": "REPORT",
+        "prize": "36.316,00",
+        "report": "90.820,19"
+      },
+      {
+        "category": "III (4/5+J)",
+        "winners": "1",
+        "prize": "36.316,00",
+        "report": "-"
+      },
+      {
+        "category": "IV (4/5)",
+        "winners": "30",
+        "prize": "605,26",
+        "report": "-"
+      },
+      {
+        "category": "V (3/5+J)",
+        "winners": "56",
+        "prize": "405,31",
+        "report": "-"
+      },
+      {
+        "category": "VI (3/5)",
+        "winners": "828",
+        "prize": "71,27",
+        "report": "-"
+      },
+      {
+        "category": "VII (2/5+J)",
+        "winners": "749",
+        "prize": "36,36",
+        "report": "-"
+      },
+      {
+        "category": "VIII (1/5+J)",
+        "winners": "3.809",
+        "prize": "22,64",
+        "report": "-"
+      }
+    ],
+    "total_fund": "La tragerea Joker din 6.12.2026, s-au incasat 1.703.256 lei din 212.907 variante puse pe 118.508 bilete."
+  }
+}
